@@ -19,7 +19,7 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 # ========== إعدادات البوت ==========
-TOKEN = "8383798646:AAHvbGP4AtDsp2_55jZKyaFeUE18xKuWc4s"
+TOKEN = "8851844609:AAGdz0CUyP0Zs3r6O81cdKzMYJ2B1xmaxOE"
 bot = telebot.TeleBot(TOKEN, parse_mode=None)
 
 # ========== متغيرات النظام ==========
